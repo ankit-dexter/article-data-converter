@@ -1,0 +1,17 @@
+dataset:
+  name: ag_news
+  source: ag_news
+  split: train
+
+input:
+  csv_path: test.csv
+
+output:
+  base_dir: output
+  shard_size: 10000
+
+labels:
+  1: World
+  2: Sports
+  3: Business
+  4: Sci/Tech
